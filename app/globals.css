@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+:root {
+  --navy: #1a2744;
+  --navy-mid: #243560;
+  --navy-soft: #2c4a8a;
+  --gold: #c9a84c;
+  --gold-soft: #f5ecd4;
+  --mist: #f4f6fb;
+  --line: #e2e8f4;
+}
+
+body {
+  background: var(--mist);
+  font-family: 'Segoe UI', system-ui, sans-serif;
+}
